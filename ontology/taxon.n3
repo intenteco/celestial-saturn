@@ -1,0 +1,16 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-saturn> a eco:NaturalEmbodiment ;
+    dct:title "Celestial Saturn & Ring System (JPL 699)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "1.804"^^xsd:decimal ;
+    eco:canopyWidthM "4.5"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-saturn#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-saturn#socket_ecological_couple> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+<https://ecopunk.org/entity/cosmos/celestial-saturn> cosmos:jplNaifId 699 ; cosmos:meanRadiusKm "58232.0"^^xsd:decimal ; cosmos:obliquityDeg "26.73"^^xsd:decimal .

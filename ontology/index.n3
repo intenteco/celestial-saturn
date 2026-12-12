@@ -1,0 +1,8 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-saturn> a eco:NaturalEmbodiment ;
+    dct:title "Celestial Saturn & Ring System (JPL 699)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:primarySubject <https://ecopunk.org/entity/cosmos/celestial-saturn#subject> .
